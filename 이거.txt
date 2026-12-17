@@ -1,0 +1,35 @@
+{
+  "office": {
+    "name": "토지공인중개사사무소",
+    "ceo": "임정희",
+    "position": "대표 공인중개사",
+    "phone": "",
+    "mobile": "010-5858-5635",
+    "regNo": "wp41220-2025-1005",
+    "bizNo": "123-86-34170",
+    "address": "경기도 안산시 단원구 화정천서로 198 102호",
+    "kakao": "https://opea.kakao.com/paran1519.net",
+    "slogan": "TOJI BLOOM",
+    "callMobile": true,
+    "logo": "",
+    "photo": "KakaoTalk_20261217_195653775.png"
+  },
+  "area": "초지역",
+  "color": "#0f7c7a",
+  "regions": [
+    {
+      "code": "41273",
+      "name": "경기 안산시 단원구"
+    }
+  ],
+  "groups": [
+    {
+      "name": "초지",
+      "code": "41273",
+      "dongs": [
+        "초지동"
+      ]
+    }
+  ],
+  "shop": true
+}
